@@ -1,0 +1,32 @@
+{
+    "books": {
+        "10005": {
+            "author_name": "test",
+            "book_name": "test",
+            "book_quantity": 8
+        },
+        "10006": {
+            "author_name": "test-1",
+            "book_name": "test-1",
+            "book_quantity": 12
+        },
+        "10007": {
+            "author_name": "test-3",
+            "book_name": "test-3",
+            "book_quantity": 5
+        },
+        "10008": {
+            "author_name": "utsav",
+            "book_name": "utsav",
+            "book_quantity": 10
+        }
+    },
+    "authors": [
+        "utsav",
+        "test-1",
+        "test",
+        "test-3"
+    ],
+    "book_id": 10009,
+    "borrow_books": []
+}
